@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Danh mục công bố khoa học của MATHY-NLU."><title>Công bố — MATHY-NLU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/academic.css">
+  <link rel="stylesheet" href="/design-system.css">
+  <script src="/shell.js" defer></script>
+  <script src="/academic.js" defer></script>
+  <script src="/pages-config.js"></script>
+</head>
+<body data-academic-page="publications">
+  <a class="skip-link" href="#main" data-shell-i18n="skip">Bỏ qua đến nội dung chính</a>
+  <header class="site-header" data-header>
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="MATHY-NLU — Trang chủ" data-shell-aria-label="homeLabel"><img class="brand-logo" src="https://mathy-nlu.mathy-nlu-website.workers.dev/assets/mathy-logo.png" alt="MATHY-NLU"></a>
+      <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
+        <span class="sr-only" data-shell-i18n="menu">Mở menu</span><span></span><span></span>
+      </button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Điều hướng chính" data-shell-aria-label="navLabel" data-navigation>
+        <a href="/" data-nav-path="/" data-nav-vi="Trang chủ" data-nav-en="Home">Trang chủ</a>
+        <a href="/research" data-nav-path="/research" data-nav-vi="Nghiên cứu" data-nav-en="Research">Nghiên cứu</a>
+        <a href="/activities" data-nav-path="/activities" data-nav-vi="Hoạt động" data-nav-en="Activities">Hoạt động</a>
+        <a href="/people" data-nav-path="/people" data-nav-vi="Thành viên" data-nav-en="People">Thành viên</a>
+        <a href="/publications" data-nav-path="/publications" data-nav-vi="Công bố" data-nav-en="Publications" aria-current="page">Công bố</a>
+        <a href="/projects" data-nav-path="/projects" data-nav-vi="Dự án" data-nav-en="Projects">Dự án</a>
+        <a href="/announcements" data-nav-path="/announcements" data-nav-vi="Thông báo" data-nav-en="Announcements">Thông báo</a>
+      </nav>
+      <div class="language-switch" role="group" aria-label="Chọn ngôn ngữ" data-shell-aria-label="languageLabel" data-language-switcher>
+        <button type="button" class="is-active" data-language="vi" aria-pressed="true" lang="vi">VI</button><span aria-hidden="true">/</span><button type="button" data-language="en" aria-pressed="false" lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="content-hero"><div class="shell"><h1 data-i18n="publicationsHeroTitle">Công bố</h1><p data-i18n="publicationsHeroLead">Tra cứu các công trình về lượng mưa, hạn thủy văn và dòng chảy theo năm hoặc chủ đề.</p></div></section>
+    <section class="academic-section"><div class="academic-shell">
+      <h2 class="sr-only" data-i18n="publicationsIntroTitle">Tìm theo năm hoặc chủ đề.</h2>
+      <div class="publication-tools" aria-label="Bộ lọc công bố" data-i18n-aria-label="filtersLabel">
+        <label class="publication-filter" for="publication-year"><span data-i18n="filterYear">Năm</span><select id="publication-year" data-publication-year><option value="" data-i18n="allYears">Tất cả năm</option></select></label>
+        <label class="publication-filter" for="publication-category"><span data-i18n="filterCategory">Chủ đề</span><select id="publication-category" data-publication-category><option value="" data-i18n="allCategories">Tất cả chủ đề</option></select></label>
+        <button class="publication-reset" type="button" data-publication-reset data-i18n="resetFilters">Xóa bộ lọc</button>
+      </div>
+      <p class="publication-count" data-publication-count aria-live="polite"></p>
+      <div data-publication-list></div>
+      <p class="academic-state" data-page-state data-i18n="loading">Đang tải nội dung…</p>
+      <p class="academic-state" data-no-results hidden data-i18n="noResults">Không có công bố phù hợp với bộ lọc này.</p>
+    </div></section>
+  </main>
+  <footer class="site-footer" data-public-footer>
+    <div class="shell footer-top">
+      <div><a class="brand footer-brand" href="/" aria-label="MATHY-NLU — Trang chủ" data-shell-aria-label="homeLabel"><img class="brand-logo" src="https://mathy-nlu.mathy-nlu-website.workers.dev/assets/mathy-logo.png" alt="MATHY-NLU"></a></div>
+      <div class="footer-nav"><p data-shell-i18n="navigate">Điều hướng</p>
+        <a href="/" data-nav-path="/" data-nav-vi="Trang chủ" data-nav-en="Home">Trang chủ</a>
+        <a href="/research" data-nav-path="/research" data-nav-vi="Nghiên cứu" data-nav-en="Research">Nghiên cứu</a>
+        <a href="/activities" data-nav-path="/activities" data-nav-vi="Hoạt động" data-nav-en="Activities">Hoạt động</a>
+        <a href="/people" data-nav-path="/people" data-nav-vi="Thành viên" data-nav-en="People">Thành viên</a>
+        <a href="/publications" data-nav-path="/publications" data-nav-vi="Công bố" data-nav-en="Publications">Công bố</a>
+        <a href="/projects" data-nav-path="/projects" data-nav-vi="Dự án" data-nav-en="Projects">Dự án</a>
+        <a href="/announcements" data-nav-path="/announcements" data-nav-vi="Thông báo" data-nav-en="Announcements">Thông báo</a>
+      </div>
+      <div class="footer-nav"><p data-shell-i18n="connect">Kết nối</p><a href="https://sites.google.com/hcmuaf.edu.vn/mathygroup" target="_blank" rel="noreferrer" data-shell-i18n="currentSite">Website hiện tại</a></div>
+    </div>
+    <div class="shell footer-bottom"><span>© <span data-current-year>2026</span> MATHY-NLU</span><span data-shell-i18n="footerNote">MATHY-NLU</span></div>
+  </footer>
+</body></html>
