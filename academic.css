@@ -1,7 +1,7 @@
 .academic-shell { width: var(--shell); margin-inline: auto; }
 .academic-kicker { margin: 0 0 22px; color: var(--brand-mid); font-size: 14px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
 .academic-section.white { background: white; }
-.academic-section h2 { margin: 0; font-family: var(--display); font-size: clamp(34px, 5vw, 58px); line-height: 1.08; letter-spacing: -.04em; }
+.academic-section h2 { margin: 0; font-family: var(--display); font-size: clamp(34px, 5vw, 58px); line-height: 1.24; letter-spacing: -.015em; }
 .academic-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
 .academic-card { min-width: 0; padding: 28px; background: white; border-top: 3px solid var(--brand-primary); box-shadow: var(--shadow); }
 .academic-card h2, .academic-card h3 { margin: 0; font-family: var(--display); line-height: 1.25; }
@@ -40,7 +40,7 @@
 .academic-state { padding: 28px; color: var(--ink-soft); background: white; border: 1px solid var(--line); }
 .academic-cta { padding: 72px 0; color: white; background: var(--brand-primary); }
 .academic-cta-row { display: flex; align-items: center; justify-content: space-between; gap: 42px; }
-.academic-cta h2 { max-width: 760px; margin: 0; font-family: var(--display); font-size: clamp(34px, 5vw, 58px); line-height: 1.08; }
+.academic-cta h2 { max-width: 760px; margin: 0; font-family: var(--display); font-size: clamp(34px, 5vw, 58px); line-height: 1.24; }
 .academic-cta .academic-link { margin-left: 20px; color: white; }
 .academic-button { display: inline-flex; flex: 0 0 auto; padding: 15px 22px; color: var(--brand-ink); background: white; font-weight: 800; }
 @media (max-width: 1000px) { .academic-grid, .people-grid { grid-template-columns: 1fr 1fr; } }

@@ -1,0 +1,101 @@
+/* Editorial homepage */
+.field-intro {display:grid;grid-template-columns:1.35fr 1fr;gap:5%;align-items:start;padding-block:clamp(32px,4vw,64px)}
+.field-intro h1 {margin:0;color:#176da9;font:600 17px/1.45 var(--sans);letter-spacing:0}
+.field-intro h1 strong {display:block;margin:9px 0;color:#0b2a43;font:600 clamp(34px,3.4vw,50px)/1.28 var(--serif);letter-spacing:-.018em;text-wrap:balance}
+.alternate-name {font:italic 21px/1.4 var(--serif);color:#405e73;margin:0 0 25px}
+.field-description {font:400 17px/1.7 var(--sans);color:#243e51}
+.field-description p {margin:0 0 16px}
+.field-intro figure {margin:0}
+.field-intro figure img {width:100%;display:block;height:auto}
+.field-link:hover,main .managed-card h3 a:hover {text-decoration:underline;text-underline-offset:4px}
+.field-link {display:inline-flex;align-items:center;min-height:42px;color:#0966a5;font-size:16px;font-weight:600;gap:10px}
+.field-link::after {content:'→';font-size:21px}
+#main .section {background:white;padding:0}
+#main .section>.shell {padding-block:40px 56px;border-top:1px solid #bdd3e1}
+.field-heading {display:flex;align-items:baseline;justify-content:space-between;gap:6px 22px;flex-wrap:wrap;margin-bottom:24px}
+.field-heading h2 {font:600 clamp(30px,3vw,39px)/1.3 var(--serif);letter-spacing:-.01em;margin:0;color:#0b2a43}
+#main .managed-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+#main .managed-card,#main .people-card {border:none;background:transparent;border-radius:0;box-shadow:none;transform:none;min-height:0}
+#main .managed-card-body,#main .people-card-body {padding:0;gap:10px}
+#main .managed-card img,#main .people-portrait {margin-bottom:16px;border-radius:0}
+#main .managed-card-meta {color:#416782;letter-spacing:0;text-transform:none;font-size:14px;display:flex;justify-content:start;flex-wrap:wrap;gap:4px 16px}
+#main .managed-card h3,#main .people-card h3 {font:600 21px/1.38 var(--sans);letter-spacing:-.01em;margin:0}
+#main h3 .managed-card-link {display:inline;color:inherit;font:inherit;padding:0;margin:0;letter-spacing:inherit;text-transform:none}
+#main h3 .managed-card-link::after {display:none}
+#main .managed-card-summary {font-size:16px;color:#40596a}
+#main .people-portrait,#main .people-portrait img {min-height:0;aspect-ratio:4/3;object-position:50% 30%}
+#main .people-card-body>p:not(.academic-kicker) {min-height:0}
+#main #publications .managed-grid {grid-template-columns:1fr;gap:20px}
+#publications .managed-card+.managed-card {padding-top:20px;border-top:1px solid #e1ebf0}
+@media(max-width:1000px){
+ .field-intro {grid-template-columns:1fr;gap:24px}
+ .field-intro figure {max-width:540px;margin-inline:auto}
+ #main .managed-grid {grid-template-columns:1fr 1fr}
+}
+@media(max-width:690px){
+ .field-intro h1 strong {font-size:33px}
+ .alternate-name {font-size:18px;margin-bottom:20px}
+ .field-description {font-size:16px;line-height:1.65}
+ #main .managed-grid {grid-template-columns:1fr}
+ #main .section>.shell {padding-block:28px 38px}
+ .field-heading {margin-bottom:16px}
+ .field-link {font-size:15px}
+}
+
+/* News and publications use a date column, with links on the titles. */
+#main .managed-card-meta, #main .managed-card-summary {margin:0}
+#main .managed-card {overflow:visible;overflow-wrap:anywhere}
+#main h3 .managed-card-link {color:#105f92;text-decoration-thickness:1px}
+#main h3 .managed-card-link[target="_blank"]::after {display:inline;content:" ↗";font-size:.78em;white-space:nowrap}
+#main :is(#activities,#publications) .managed-grid {grid-template-columns:1fr;gap:0}
+#main :is(#activities,#publications) .managed-card {display:flex;flex-direction:row-reverse;gap:24px;align-items:start}
+#main :is(#activities,#publications) .managed-card+.managed-card {margin-top:22px;padding-top:22px;border-top:1px solid #dae5ed}
+#main :is(#activities,#publications) .managed-card img {width:18%;margin:0}
+#main :is(#activities,#publications) .managed-card-body {display:grid;grid-template-columns:minmax(145px,18%) 1fr;gap:6px 26px;min-width:0}
+#main :is(#activities,#publications) .managed-card-meta {grid-column:1;grid-row:1/3;display:flex;flex-direction:column;align-items:start;gap:3px;font-weight:400}
+#main :is(#activities,#publications) .managed-card-meta time {font-weight:600;color:#123650;font-size:17px;font-variant-numeric:tabular-nums}
+#main :is(#activities,#publications) :is(h3,.managed-card-summary) {grid-column:2;max-width:86ch}
+#main #publications .managed-card-meta time {font:600 26px/1.3 var(--serif)}
+#main #publications .managed-card-meta span {font-style:italic}
+#main #projects .managed-grid {grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:34px}
+#main #projects .managed-card-meta {flex-direction:row-reverse;justify-content:flex-end;font-weight:500}
+#main #research:not([hidden]) {padding:26px 0;border-top:1px solid #bdd3e1}
+#main #research .managed-card {flex-direction:row;gap:24px}
+#main #research img {width:min(32%,280px);object-fit:contain;align-self:start}
+#main .section.links-only>.shell {padding-block:10px}
+.links-only .field-heading {margin:0}
+.links-only h2 {display:none}
+
+/* A compact portrait directory. Full biographies remain on the People page. */
+#main #people .managed-grid {grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:26px 20px}
+#main .people-card {max-width:225px;overflow:visible}
+#main .people-portrait, #main .people-portrait img {width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center 24%}
+#main .people-portrait {background:#e3f1fa;color:#155e8d;margin-bottom:12px;overflow:hidden}
+#main .people-portrait span {font-size:32px;letter-spacing:0}
+#main .people-card-body {display:flex;flex-direction:column;gap:4px}
+#main .people-card-body h3 {order:-1;font-size:17px;letter-spacing:0}
+#main .people-card-body p:not(.academic-kicker) {display:none}
+#main .people-card-body .academic-kicker {margin:0;font:400 14px/1.5 var(--sans);letter-spacing:0;text-transform:none;color:#40596a}
+#main .people-card-body .academic-link {font-size:14px;align-self:start;margin:0;padding:3px 0;min-height:32px}
+@media(max-width:1050px){
+ #main #people .managed-grid {grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:760px){
+ #main #people .managed-grid {grid-template-columns:repeat(2,1fr)}
+ #main .people-card {display:flex;align-items:center;gap:16px;max-width:none}
+ #main .people-portrait {flex:0 0 84px;width:84px;margin:0}
+ #main :is(#activities,#publications) .managed-card-body {display:flex;gap:6px}
+ #main :is(#activities,#publications) .managed-card-meta {flex-direction:row;align-items:baseline;gap:4px 14px;flex-wrap:wrap}
+ #main :is(#activities,#publications) .managed-card-meta time {font:600 15px/1.5 var(--sans)}
+ #main :is(#activities,#publications,#research) .managed-card {flex-direction:column;gap:12px}
+ #main :is(#activities,#publications,#research) .managed-card img {width:100%;max-height:230px;object-fit:cover;margin:0}
+ #main .managed-card h3 {font-size:19px}
+ .field-heading {align-items:center}
+ .field-heading h2 {font-size:28px}
+}
+@media(max-width:620px){
+ #main #people .managed-grid {grid-template-columns:1fr;gap:18px}
+ #main .people-card-body {gap:1px}
+ .field-heading {display:block;margin-bottom:14px}
+ .field-heading .field-link {font-size:14px;min-height:36px}
+}

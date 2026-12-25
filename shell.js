@@ -12,8 +12,8 @@
   ].map(Object.freeze));
 
   const copy = {
-    vi: { skip: 'Bỏ qua đến nội dung chính', menu: 'Mở menu', closeMenu: 'Đóng menu', homeLabel: 'MATHY-NLU — Trang chủ', navLabel: 'Điều hướng chính', languageLabel: 'Chọn ngôn ngữ', navigate: 'Điều hướng', connect: 'Kết nối', currentSite: 'Website hiện tại', footerNote: 'MATHY-NLU' },
-    en: { skip: 'Skip to main content', menu: 'Open menu', closeMenu: 'Close menu', homeLabel: 'MATHY-NLU — Home', navLabel: 'Primary navigation', languageLabel: 'Choose language', navigate: 'Navigate', connect: 'Connect', currentSite: 'Current website', footerNote: 'MATHY-NLU' },
+    vi: { skip: 'Bỏ qua đến nội dung chính', menu: 'Mở menu', closeMenu: 'Đóng menu', homeLabel: 'MATHY-NLU — Trang chủ', navLabel: 'Điều hướng chính', languageLabel: 'Chọn ngôn ngữ', navigate: 'Điều hướng', connect: 'Kết nối', footerNote: 'Trường Đại học Nông Lâm TP.HCM' },
+    en: { skip: 'Skip to main content', menu: 'Open menu', closeMenu: 'Close menu', homeLabel: 'MATHY-NLU — Home', navLabel: 'Primary navigation', languageLabel: 'Choose language', navigate: 'Navigate', connect: 'Connect', footerNote: 'Nong Lam University, Ho Chi Minh City' },
   };
   let active = null;
 

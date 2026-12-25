@@ -5,7 +5,7 @@ const academicTranslations = {
     language: 'Chọn ngôn ngữ', loading: 'Đang tải nội dung…', loadError: 'Chưa thể tải nội dung lúc này.',
     empty: 'Nội dung đang được cập nhật.', viewDetails: 'Xem chi tiết', footerNote: 'Science for water · Knowledge for resilience',
     researchHeroTitle: 'Nghiên cứu',
-    researchHeroLead: 'Nhóm nghiên cứu tác động của khí hậu và hoạt động của con người đến dòng chảy.',
+    researchHeroLead: 'Tìm hiểu các hướng nghiên cứu của nhóm qua từng dự án.',
     questionsKicker: 'Tra cứu', questionsTitle: 'Thông tin nghiên cứu và các danh mục liên quan.',
     q1Tag: 'Nghiên cứu', q1Title: 'Thông tin nghiên cứu', q1Body: 'Tìm hiểu cách nhóm nghiên cứu dòng chảy, lũ và hạn ở các quy mô khác nhau.',
     q2Tag: 'Dự án', q2Title: 'Danh mục dự án', q2Body: 'Các đề tài trải từ thay đổi dài hạn của dòng chảy đến đánh giá lũ ở miền Trung Việt Nam.',
@@ -18,12 +18,12 @@ const academicTranslations = {
     projectsKicker: 'Dự án', projectsTitle: 'Danh mục dự án.',
     researchCta: 'Tra cứu danh mục công bố.', researchCtaButton: 'Đến trang Công bố',
     peopleHeroTitle: 'Thành viên',
-    peopleHeroLead: 'Tìm hiểu về các thành viên MATHY-NLU, vai trò và hồ sơ học thuật của từng người.',
+    peopleHeroLead: 'Xem danh sách thành viên, vai trò và hồ sơ học thuật của từng người.',
     peopleIntroKicker: 'Đội ngũ', peopleIntroTitle: 'Danh sách thành viên.',
     peopleIntroBody: 'Xem thông tin trong các hồ sơ dưới đây.',
     peopleCta: 'Xem các thông tin và thông báo.', peopleCtaButton: 'Xem thông báo', academicProfile: 'Hồ sơ học thuật',
     publicationsHeroTitle: 'Công bố',
-    publicationsHeroLead: 'Tra cứu các công trình về lượng mưa, hạn thủy văn và dòng chảy theo năm hoặc chủ đề.',
+    publicationsHeroLead: 'Tra cứu các công trình nghiên cứu của nhóm theo năm công bố hoặc chủ đề.',
     publicationsIntroKicker: 'Danh mục', publicationsIntroTitle: 'Tìm theo năm hoặc chủ đề.',
     filterYear: 'Năm', filterCategory: 'Chủ đề', allYears: 'Tất cả năm', allCategories: 'Tất cả chủ đề', resetFilters: 'Xóa bộ lọc',
     noResults: 'Không có công bố phù hợp với bộ lọc này.', publicationSingular: 'công bố', publicationPlural: 'công bố',
@@ -34,7 +34,7 @@ const academicTranslations = {
     language: 'Choose language', loading: 'Loading content…', loadError: 'Content is temporarily unavailable.',
     empty: 'Content is being updated.', viewDetails: 'View details', footerNote: 'Science for water · Knowledge for resilience',
     researchHeroTitle: 'Research',
-    researchHeroLead: 'We study how climate and human activity affect river flow.',
+    researchHeroLead: 'Explore the group’s research interests through its projects.',
     questionsKicker: 'Browse', questionsTitle: 'Research information and related collections.',
     q1Tag: 'Research', q1Title: 'Research information', q1Body: 'Explore how the group studies streamflow, floods and drought across scales.',
     q2Tag: 'Projects', q2Title: 'Project collection', q2Body: 'Projects range from long-term shifts in river flow to flood assessment in central Vietnam.',
@@ -47,12 +47,12 @@ const academicTranslations = {
     projectsKicker: 'Projects', projectsTitle: 'Project collection.',
     researchCta: 'Browse the publication collection.', researchCtaButton: 'View Publications',
     peopleHeroTitle: 'People',
-    peopleHeroLead: 'Explore the roles and academic profiles of MATHY-NLU members.',
+    peopleHeroLead: 'Browse group members, their roles and their academic profiles.',
     peopleIntroKicker: 'The team', peopleIntroTitle: 'People directory.',
     peopleIntroBody: 'Browse information in the profiles below.',
     peopleCta: 'Browse information and announcements.', peopleCtaButton: 'View announcements', academicProfile: 'Academic profile',
     publicationsHeroTitle: 'Publications',
-    publicationsHeroLead: 'Browse studies on rainfall, hydrological drought and river flow by year or topic.',
+    publicationsHeroLead: 'Search the group’s publications by year or topic.',
     publicationsIntroKicker: 'The collection', publicationsIntroTitle: 'Browse by year or topic.',
     filterYear: 'Year', filterCategory: 'Topic', allYears: 'All years', allCategories: 'All topics', resetFilters: 'Reset filters',
     noResults: 'No publications match these filters.', publicationSingular: 'publication', publicationPlural: 'publications',
@@ -392,6 +392,9 @@ function setAcademicLanguage(language) {
     publicationFilters = filtersForLanguageChange(publicationFilters, previous, selected);
   }
   academicLanguage = selected;
+  const description = document.querySelector('meta[name="description"]');
+  const lead = academicTranslations[selected][document.body?.dataset.academicPage + 'HeroLead'];
+  if (description && lead) description.content = lead;
   document.querySelectorAll('[data-i18n]').forEach((element) => {
     const value = academicTranslations[selected][element.dataset.i18n];
     if (value) element.textContent = value;

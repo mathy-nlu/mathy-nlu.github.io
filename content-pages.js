@@ -114,7 +114,11 @@
       parent.append(link);
     };
     function render() {
-      if (intro) intro.textContent = language === "en" ? intro.dataset.en : vietnameseIntro;
+      if (intro) {
+        intro.textContent = language === "en" ? intro.dataset.en : vietnameseIntro;
+        const description = doc.querySelector('meta[name="description"]');
+        if (description) description.content = intro.textContent;
+      }
       const strings = copy[language];
       const label = collectionLabel(type, language);
       heading.textContent = label || strings.detail;
